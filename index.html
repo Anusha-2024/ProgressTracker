@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Preparation Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Placement Preparation Tracker</h1>
+
+    <div class="card">
+      <input type="text" id="company" placeholder="Company Name">
+
+      <input type="number" id="problems" placeholder="Problems Solved">
+
+      <textarea id="notes" placeholder="Interview notes or topics covered"></textarea>
+
+      <button onclick="saveProgress()">Save Progress</button>
+    </div>
+
+    <div class="progress-box" id="progressBox"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
